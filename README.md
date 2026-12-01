@@ -80,32 +80,3 @@ Check and follow the license terms for each model before downloading or
 redistributing it. Keep model weights and datasets out of GitHub unless you
 have permission and intentionally want to distribute them.
 
-## Publish your source on GitHub
-
-1. Create a new, empty repository on GitHub.
-2. In this project folder, review the files before staging. The `.gitignore`
-   excludes the virtual environment, model weights, datasets, and the large
-   `llama.cpp` checkout. The required Humanizer prompt format is included as
-   `humanizer_prompt_format.json`.
-3. Initialize and push the source:
-
-   ```sh
-   git init -b main
-   git add .
-   git status --short
-   git diff --cached --stat
-   ```
-
-   Check the staged list and sizes. Do not continue if it contains private
-   files, model weights, datasets, or credentials.
-
-   ```sh
-   git commit -m "Publish Veil source"
-   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-   git push -u origin main
-   ```
-
-Replace the remote URL with the one GitHub shows for your new repository. To
-share a downloadable Windows app rather than source, you would also need to
-build and test a Windows release; the commands above publish source code, not
-an installer.
