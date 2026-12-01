@@ -1,0 +1,8 @@
+{
+  "style": "legacy",
+  "sep": "\n\n",
+  "fingerprint": "cc51d66b4c593fbe",
+  "instr": "",
+  "chat": false,
+  "note": "推理时需 draft + sep"
+}

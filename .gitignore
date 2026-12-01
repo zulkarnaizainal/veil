@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Downloaded models and datasets are large and may have separate licenses.
+models/
+data/
+*.gguf
+
+# The local llama.cpp checkout is not part of this project.
+llama.cpp/
